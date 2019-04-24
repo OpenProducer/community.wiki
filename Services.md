@@ -6,9 +6,6 @@ OpenProducer Collective works on open source projects, educational programs, tra
 ### No direct to customer/client consulting
 While OpenProducer accepts funding for open source work, we do not deliver bespoke solutions directly to clients and customers.  We do work with partners to support and expand their client/customer facing offerings. OpenProducer Collective members also have opportunities to work directly on client facing projects for or with partners.
 
-### Supporting other OSS projects (not our own)
-OpenProducer does not develop, maintain and sustain our own products. We do partner with maintainers and stakeholder projects and programs that align with our target verticals.
-
 ## Services
 
 ### Education and training
