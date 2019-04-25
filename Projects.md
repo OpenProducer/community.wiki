@@ -1,5 +1,15 @@
 ## Open Source Projects
 
+### Aegir
+* Website - http://www.aegirproject.org/
+* Primary repository - https://github.com/aegir-project
+* OpenCollective - https://opencollective.com/aegir
+
+### AzuraCast
+* Website - https://www.azuracast.com/
+* Primary repository - https://github.com/AzuraCast
+* OpenCollective - https://opencollective.com/azuracast
+
 ### LibreTime
 * Website - http://libretime.org/
 * Primary repository - https://github.com/LibreTime/libretime
@@ -9,16 +19,6 @@
 * Website - https://obsproject.com/
 * Primary repository - https://github.com/obsproject/obs-studio
 * OpenCollective - https://opencollective.com/obsproject
-
-### ELMS:LN
-* Website - https://www.elmsln.org/
-* Primary repository - https://github.com/elmsln/elmsln
-* OpenCollective - https://opencollective.com/elmsln
-
-### Aegir
-* Website - http://www.aegirproject.org/
-* Primary repository - https://github.com/aegir-project
-* OpenCollective - https://opencollective.com/aegir
 
 ### OpenDevShop
 * Website - https://getdevshop.com/
