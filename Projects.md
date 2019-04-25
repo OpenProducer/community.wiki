@@ -1,10 +1,5 @@
 ## Open Source Projects
 
-### Aegir
-* Website - http://www.aegirproject.org/
-* Primary repository - https://github.com/aegir-project
-* OpenCollective - https://opencollective.com/aegir
-
 ### AzuraCast
 * Website - https://www.azuracast.com/
 * Primary repository - https://github.com/AzuraCast
