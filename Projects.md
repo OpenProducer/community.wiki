@@ -19,7 +19,7 @@
 * OpenCollective - https://opencollective.com/obsproject
 
 ### OpenDevShop
-* Project type - an open source cloud hosting and testing platform
+* Project type - open source cloud hosting and testing platform
 * Website - https://getdevshop.com/
 * Primary repository - https://github.com/opendevshop/devshop
 * OpenCollective - https://opencollective.com/devshop
