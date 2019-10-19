@@ -12,6 +12,12 @@
 * Primary repository - https://github.com/LibreTime/libretime
 * OpenCollective - N/A
 
+### Lightning
+* Project type - Drupal distribution that enables developers to create great authoring experiences and empower editorial teams.
+* Website - https://lightning.acquia.com/
+* Primary repository - https://github.com/acquia/lightning
+* OpenCollective - N/A
+
 ### Open Broadcaster Software
 * Project type - open source tool that creators use to broadcast their content to the world through livestreams and recordings
 * Website - https://obsproject.com/
@@ -23,6 +29,12 @@
 * Website - https://getdevshop.com/
 * Primary repository - https://github.com/opendevshop/devshop
 * OpenCollective - https://opencollective.com/devshop
+
+### Radio Station WordPress Plugin
+* Project type - WordPress plugin to run a radio station’s website
+* Website - https://netmix.com/radio-station/
+* Primary repository - https://github.com/netmix/radio-station
+* OpenCollective - 
 
 ### Thunder
 * Project type - Drupal distribution for professional publishers
