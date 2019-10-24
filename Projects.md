@@ -10,7 +10,7 @@
 * Project type - open broadcast software for scheduling and remote station management
 * Website - http://libretime.org/
 * Primary repository - https://github.com/LibreTime/libretime
-* OpenCollective - N/A
+* OpenCollective - https://opencollective.com/libretime
 
 ### Lightning
 * Project type - Drupal distribution that enables developers to create great authoring experiences and empower editorial teams.
@@ -34,7 +34,7 @@
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
 * Primary repository - https://github.com/netmix/radio-station
-* OpenCollective - 
+* OpenCollective - https://opencollective.com/netmix
 
 ### Thunder
 * Project type - Drupal distribution for professional publishers
