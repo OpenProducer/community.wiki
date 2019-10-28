@@ -31,7 +31,7 @@
 * OpenCollective - https://opencollective.com/devshop
 
 ### Open Social
-* Project type - Drupal distribution for professional publishers
+* Project type - Drupal distribution to enable and manage community
 * Website - https://www.getopensocial.com/
 * Primary repository - https://github.com/goalgorilla/open_social
 * OpenCollective - N/A
