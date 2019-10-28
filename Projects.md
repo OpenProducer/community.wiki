@@ -30,6 +30,12 @@
 * Primary repository - https://github.com/opendevshop/devshop
 * OpenCollective - https://opencollective.com/devshop
 
+### Open Social
+* Project type - Drupal distribution for professional publishers
+* Website - https://www.getopensocial.com/
+* Primary repository - https://github.com/goalgorilla/open_social
+* OpenCollective - N/A
+
 ### Radio Station WordPress Plugin
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
