@@ -12,10 +12,10 @@
 * Primary repository - https://github.com/LibreTime/libretime
 * OpenCollective - https://opencollective.com/libretime
 
-### Lightning
-* Project type - Drupal distribution that enables developers to create great authoring experiences and empower editorial teams.
-* Website - https://lightning.acquia.com/
-* Primary repository - https://github.com/acquia/lightning
+### Newspack
+* Project type - Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations. 
+* Website - https://newspack.blog/
+* Primary repository - https://github.com/Automattic/newspack-plugin
 * OpenCollective - N/A
 
 ### Open Broadcaster Software
