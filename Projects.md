@@ -6,6 +6,12 @@
 * Primary repository - https://github.com/AzuraCast
 * OpenCollective - https://opencollective.com/azuracast
 
+### Crowdfunding Extension for CMS Users
+* Project type - Crowdfunding Extension for Content Management Systems - Drupal, WordPress and beyond
+* Website - https://www.drupal.org/project/funding (Drupal)
+* Primary repository - https://www.drupal.org/project/funding (Drupal)
+* OpenCollective - https://opencollective.com/funding-extension
+
 ### LibreTime
 * Project type - open broadcast software for scheduling and remote station management
 * Website - http://libretime.org/
