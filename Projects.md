@@ -18,6 +18,12 @@
 * Primary repository - https://github.com/Automattic/newspack-plugin
 * Open Collective - N/A
 
+### OpenProducer platform
+* Project type - open source framework for building websites for radio stations, internet broadcasters, musicians, and others in the music industry. 
+* Website - https://www.openproducer.org/projects/openproducer-platform/
+* Primary repository - https://github.com/OpenProducer/openproducer-platform
+* Open Collective - https://opencollective.com/openproducerplatform
+
 ### Open Broadcaster Software
 * Project type - open source tool that creators use to broadcast their content to the world through livestreams and recordings
 * Website - https://obsproject.com/
