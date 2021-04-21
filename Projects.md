@@ -34,4 +34,4 @@
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
 * Primary repository - https://github.com/netmix/radio-station
-* Open Collective - https://opencollective.com/netmix
+* Open Collective - https://opencollective.com/radio-station
