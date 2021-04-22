@@ -24,13 +24,7 @@
 * Primary repository - https://github.com/OpenProducer/openproducer-platform
 * Open Collective - https://opencollective.com/openproducerplatform
 
-### Open Broadcaster Software
-* Project type - open source tool that creators use to broadcast their content to the world through livestreams and recordings
-* Website - https://obsproject.com/
-* Primary repository - https://github.com/obsproject/obs-studio
-* Open Collective - https://opencollective.com/obsproject
-
-### Radio Station WordPress Plugin
+### Radio Station Plugin
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
 * Primary repository - https://github.com/netmix/radio-station
