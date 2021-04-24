@@ -1,24 +1,24 @@
 [OpenProducer](https://opencollective.com/openproducer) is a service provider that leverages the [OpenCollective](https://opencollective.com/) platform and community. A few examples of how OpenProducer can provide services are as follows:
 
-### Sustaining OSS
+### Open source services
 Providing services to other collectives
 
 Funds can flow as follows:
 - OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the client collective
 - Client collective sponsors monthly amount to [OpenProducer](https://opencollective.com/openproducer) and the client collective appears on [OpenProducer collective](https://opencollective.com/openproducer) as a sponsor or backer
-- If a partner like [Netmix](https://opencollective.com/netmix) is providing a portion of the services, [OpenProducer](https://opencollective.com/openproducer) can allocate funds to [Netmix collective](https://opencollective.com/netmix)
+- If a partner like [AzuraCast](https://opencollective.com/azuracast) is providing a portion of the services, [OpenProducer](https://opencollective.com/openproducer) can allocate funds to [AzuraCast collective](https://opencollective.com/azuracast)
 - Individuals doing the work can expense or invoice against [OpenProducer collective](https://opencollective.com/openproducer) or the client collective
 
 Priority OSS projects and collectives include:
-* AzuraCast
-* LibreTime
-* Radio Station plugin
-* OpenProducer platform
-* Newspack
+* [AzuraCast](https://github.com/OpenProducer/community/wiki/Projects#azuracast)
+* [LibreTime](https://github.com/OpenProducer/community/wiki/Projects#libretime)
+* [Radio Station plugin](https://github.com/OpenProducer/community/wiki/Projects#radio-station-plugin)
+* [OpenProducer platform](https://github.com/OpenProducer/community/wiki/Projects#openproducer-platform)
+* [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 
 
-### White Label Service offerings
-Providing and/or supporting white label SaaS offerings for new or existing open communities or initiatives 
+### Partner service offerings
+Working with partners on new or existing service offerings
 
 Funds can flow as follows:
 - OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the platform collective (Netmix, AzuraCast, LibreTime etc.)
@@ -28,9 +28,10 @@ Funds can flow as follows:
 
 #### Netmix SaaS 
 Still working out the details:
-* OpenProducer
-* AzuraCast
-* LibreTime
+* [AzuraCast](https://github.com/OpenProducer/community/wiki/Projects#azuracast)
+* [LibreTime](https://github.com/OpenProducer/community/wiki/Projects#libretime)
+* [OpenProducer platform](https://github.com/OpenProducer/community/wiki/Projects#openproducer-platform)
+* [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 
 ### Partner platforms
 Managing and expanding existing partner platforms
