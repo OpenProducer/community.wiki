@@ -1,7 +1,7 @@
 [OpenProducer](https://opencollective.com/openproducer) is a service provider that leverages the [OpenCollective](https://opencollective.com/) platform and community. A few examples of how OpenProducer can provide services are as follows:
 
 ### Open source services
-Providing services to other collectives
+Providing [services](https://github.com/OpenProducer/community/wiki/Services) to other collectives
 
 Funds can flow as follows:
 - OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the client collective
