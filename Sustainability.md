@@ -4,10 +4,10 @@
 Providing [services](https://github.com/OpenProducer/community/wiki/Services) to other collectives
 
 Funds can flow as follows:
-- OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the client collective
-- Client collective sponsors monthly amount to [OpenProducer](https://opencollective.com/openproducer) and the client collective appears on [OpenProducer collective](https://opencollective.com/openproducer) as a sponsor or backer
-- If a partner like [AzuraCast](https://opencollective.com/azuracast) is providing a portion of the services, [OpenProducer](https://opencollective.com/openproducer) can allocate funds to [AzuraCast collective](https://opencollective.com/azuracast)
-- Individuals doing the work can expense or invoice against [OpenProducer collective](https://opencollective.com/openproducer) or the client collective
+- OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the project collective
+- Project collective sponsors monthly amount to [OpenProducer](https://opencollective.com/openproducer) and the project collective appears on [OpenProducer collective](https://opencollective.com/openproducer) and website as a sponsor or backer
+- If a project like [AzuraCast](https://opencollective.com/azuracast) is providing a portion of the services, [OpenProducer](https://opencollective.com/openproducer) can allocate funds to [AzuraCast collective](https://opencollective.com/azuracast)
+- Individuals doing the work can expense or invoice against [OpenProducer collective](https://opencollective.com/openproducer) or the project collective
 
 Priority OSS projects and collectives include:
 * [AzuraCast](https://github.com/OpenProducer/community/wiki/Projects#azuracast)
@@ -21,10 +21,10 @@ Priority OSS projects and collectives include:
 Working with partners on new or existing service offerings
 
 Funds can flow as follows:
-- OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the platform collective (Netmix, AzuraCast, LibreTime etc.)
-- Platform collective sponsors monthly amount to [OpenProducer collective](https://opencollective.com/openproducer) and the platform collective appears on [OpenProducer collective](https://opencollective.com/openproducer) as a sponsor or backer
-- Platform collective sponsors monthly amount to white label provider for hosting and add-on services
-- Individuals doing the work can expense or invoice against [OpenProducer collective](https://opencollective.com/openproducer) or platform collective.
+- OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the project collective (Netmix, AzuraCast, LibreTime etc.)
+- Project collective sponsors monthly amount to [OpenProducer collective](https://opencollective.com/openproducer) and the project collective appears on [OpenProducer collective](https://opencollective.com/openproducer) and website as a sponsor or backer
+- Project collective sponsors monthly amount to white label provider for hosting and add-on services
+- Individuals doing the work can expense or invoice against [OpenProducer collective](https://opencollective.com/openproducer) or project collective.
 
 #### Netmix SaaS 
 Still working out the details:
@@ -33,8 +33,8 @@ Still working out the details:
 * [OpenProducer platform](https://github.com/OpenProducer/community/wiki/Projects#openproducer-platform)
 * [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 
-### Partner platforms
-Managing and expanding existing partner platforms
+### Partner projects
+Managing and expanding existing partner projects
 
 Funds can flow as follows:
 - OpenProducer helps direct resources (fundraising, marketing, events, social networking) to the partner collective 
