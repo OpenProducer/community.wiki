@@ -46,8 +46,9 @@
 * Open Collective - https://opencollective.com/openproducerplatform
 * Budget goal -  
 * Core team
-   * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach; Acting product owner 
-   * 
+   -  [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
+   -  [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
+   -  [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach, fundraising (20-40 hr/mo)
 * People needs 
   * Lead developer/maintainer (10-20 hr/mo)
   * Product/Project management (10-20 hr/mo)
