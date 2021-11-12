@@ -38,24 +38,6 @@
   * Fundraiser (10-20 hr/mo)
   * Technical writer (10-20 hr/mo)
 
-
-### OpenProducer platform
-* Project type - open source framework for building websites for radio stations, internet broadcasters, musicians, and others in the music industry. 
-* Website - https://www.openproducer.org/projects/openproducer-platform/
-* Primary repository - https://github.com/OpenProducer/openproducer-platform
-* Open Collective - https://opencollective.com/openproducerplatform
-* Budget goal -  
-* Core team
-   -  [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
-   -  [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
-   -  [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach, fundraising (20-40 hr/mo)
-* People needs 
-  * Lead developer/maintainer (10-20 hr/mo)
-  * Product/Project management (10-20 hr/mo)
-  * Community management/support (10-20 hr/mo)
-  * Fundraiser (10-20 hr/mo)
-  * Technical writer (10-20 hr/mo)
-
 ### Radio Station Plugin
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
