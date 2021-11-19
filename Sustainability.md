@@ -13,7 +13,6 @@ Priority OSS projects and collectives include:
 * [AzuraCast](https://github.com/OpenProducer/community/wiki/Projects#azuracast)
 * [LibreTime](https://github.com/OpenProducer/community/wiki/Projects#libretime)
 * [Radio Station plugin](https://github.com/OpenProducer/community/wiki/Projects#radio-station-plugin)
-* [OpenProducer platform](https://github.com/OpenProducer/community/wiki/Projects#openproducer-platform)
 * [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 
 
@@ -28,10 +27,9 @@ Funds can flow as follows:
 
 #### Netmix SaaS 
 Still working out the details:
+* [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 * [AzuraCast](https://github.com/OpenProducer/community/wiki/Projects#azuracast)
 * [LibreTime](https://github.com/OpenProducer/community/wiki/Projects#libretime)
-* [OpenProducer platform](https://github.com/OpenProducer/community/wiki/Projects#openproducer-platform)
-* [Newspack](https://github.com/OpenProducer/community/wiki/Projects#newspack)
 
 ### Partner projects
 Managing and expanding existing partner projects
