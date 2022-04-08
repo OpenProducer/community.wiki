@@ -94,4 +94,22 @@ The following is inspired by Open Collective, who just [relaunched their bounty 
 * Added to the "Confirmed Contributors" group on the OpenProducer GitHub organization
 * Become candidates to work on complex issues or projects on a negotiable per-project or hourly rate  
 
+## Crowdfunding campaign
+The following is 'very' inspired by CiviCRM's [Make It Happen](https://lab.civicrm.org/community/sustainability/-/wikis/Make-It-Happen) program. We will personalize this soon.... 
+ 
+Crowdfunding campaigns are a great way to get or support new features that you’d like to see into OpenProducer projects which haven't been included within core development. Driven by the community, crowdfunding campaigns can be a fast, easy way to support a specific new feature or improvement. Not only do they fund a specific project, a portion of each campaign directly supports the Core Team.
+
+### Crowdfunding FAQ
+
+#### When will the code be ready?
+In most cases, campaigns are coordinated with a project’s release cycle. That means crowdfunded projects will have stable releases at the same time a project releases core. 
+
+#### How do I get access to the functionality?
+Crowdfunded projects are either released as part of core or as extensions available to download from our extensions directory.
+
+#### Who develops the projects?
+Crowdfunding campaigns are either carried out by the Core Team or by trusted developers on behalf of OpenProducer.
+
+#### What license is the code released under?
+Make it happens are all released under an open source license. We recommend AGPLv3 and require at least 'GPLv2 or later'.
 
