@@ -3,7 +3,7 @@
 ### AzuraCast
 * Project type - self-hosted, all-in-one web radio management suite
 * Website - https://www.azuracast.com/
-* Primary repository - https://github.com/AzuraCast
+* Primary/contributor repository - https://github.com/AzuraCast / https://github.com/OpenProducer/AzuraCast
 * Open Collective - https://opencollective.com/azuracast
 * Budget goal - 
 * Core team
@@ -19,12 +19,16 @@
   * Fundraiser - Additional ideas and personnel supporting our existing donation-based fundraising project
   * Project/product managers to assist in coordinating development efforts across the entire project
   * Frontend developers to assist in our transition to Vue-based, API-driven components for a majority of our web application
-
+* Projects 
+   * Drag-and-drop Music Scheduler - https://azuracast.featureupvote.com/suggestions/39021/draganddrop-music-scheduler
+   * Publish Live Shows and DJ Mixes to Mixcloud - https://azuracast.featureupvote.com/suggestions/173079/publish-live-shows-and-dj-mixes-to-mixcloud
+   * Statistics Overhaul - https://github.com/AzuraCast/AzuraCast/issues/5242
+   * Monetization - https://azuracast.featureupvote.com/suggestions/86397/monetization
 
 ### LibreTime
 * Project type - open broadcast software for scheduling and remote station management
 * Website - http://libretime.org/
-* Primary repository - https://github.com/LibreTime/libretime
+* Primary/contributor repository - https://github.com/LibreTime/libretime / https://github.com/OpenProducer/libretime
 * OpenCollective - https://opencollective.com/libretime
 * Core team
   * [Robb Ebright (robbt)](https://github.com/Robbt) - core development / community
@@ -42,7 +46,7 @@
 ### Radio Station Plugin
 * Project type - WordPress plugin to run a radio station’s website
 * Website - https://netmix.com/radio-station/
-* Primary repository - https://github.com/netmix/radio-station
+* Primary/contributor repository - https://github.com/netmix/radio-station / https://github.com/OpenProducer/radio-station/
 * Open Collective - https://opencollective.com/radio-station 
 * Core team
   * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
@@ -55,14 +59,18 @@
   * Fundraiser (10-20 hr/mo)
   * Technical writer (10-20 hr/mo)
 * Projects
-  * 
+  * AzuraCast / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
+  * LibreTime / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
 
 ### Newspack
 * Project type - Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations. 
 * Website - https://newspack.blog/
-* Primary repository - https://github.com/Automattic/newspack-plugin
+* Primary/contributor repository - https://github.com/Automattic/newspack-plugin / https://github.com/OpenProducer/newspack-platform
 * Open Collective - N/A
-
+* Core team (Newspack Radio platform)
+  * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
+  * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
+  * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach
 #### Goals/needs/projects
 * Budget goal - 
 * People needs 
@@ -70,4 +78,7 @@
   * Fundraiser (10-20 hr/mo)
   * Technical writer (10-20 hr/mo)
 * Projects
-  * 
+  * Newspack/Radio platform beta and service offering - https://github.com/OpenProducer/community/discussions/26
+     * Angel City Jazz - https://www.openproducer.org/projects/angel-city-jazz/
+     * Just Jazz - https://www.openproducer.org/projects/just-jazz/
+  * Newspack/Radio hackathon and training series - https://github.com/OpenProducer/community/discussions/27#discussioncomment-2504332
