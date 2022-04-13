@@ -13,12 +13,12 @@
 #### Goals/needs/projects
 * Budget goal - 
 * People needs 
-  * Community management/support folks to triage tickets, serve as the front-line for technical questions, etc.
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) - folks to triage tickets, serve as the front-line for technical questions, etc.
   * Producers - Contributors to help coordinate and produce video tutorials of the most common functions of the application and publish them on YouTube, etc
-  * Technical writers and documentation contributors - to expand our documentation, particularly in the subject of "power user" functionality for advanced use-cases
-  * Fundraiser - Additional ideas and personnel supporting our existing donation-based fundraising project
-  * Project/product managers to assist in coordinating development efforts across the entire project
-  * Frontend developers to assist in our transition to Vue-based, API-driven components for a majority of our web application
+  * [Technical writers and documentation contributors](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) - to expand our documentation, particularly in the subject of "power user" functionality for advanced use-cases
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) - Additional ideas and personnel supporting our existing donation-based fundraising project
+  * [Project/product](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management) managers to assist in coordinating development efforts across the entire project
+  * [Frontend developers](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end) to assist in our transition to Vue-based, API-driven components for a majority of our web application
 * Projects 
    * Drag-and-drop Music Scheduler - https://azuracast.featureupvote.com/suggestions/39021/draganddrop-music-scheduler
    * Publish Live Shows and DJ Mixes to Mixcloud - https://azuracast.featureupvote.com/suggestions/173079/publish-live-shows-and-dj-mixes-to-mixcloud
@@ -37,10 +37,10 @@
 #### Goals/needs/projects
 * Budget goal - 
 * People needs 
-  * Community management/support (10-20 hr/mo)
-  * Product/Project management (10-20 hr/mo)
-  * Fundraiser (10-20 hr/mo)
-  * Technical writer (10-20 hr/mo)
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
+  * [Product/Project management](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management) (10-20 hr/mo)
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
+  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
 * Projects
 
 ### Radio Station Plugin
@@ -55,9 +55,10 @@
 #### Goals/needs/projects
 * Budget goal - 
 * People needs 
-  * Community management/support (10-20 hr/mo)
-  * Fundraiser (10-20 hr/mo)
-  * Technical writer (10-20 hr/mo)
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
+  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
+  * [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (10-20 hr/mo)
 * Projects
   * AzuraCast / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
   * LibreTime / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
@@ -74,9 +75,12 @@
 #### Goals/needs/projects
 * Budget goal - 
 * People needs 
-  * Community management/support (10-20 hr/mo)
-  * Fundraiser (10-20 hr/mo)
-  * Technical writer (10-20 hr/mo)
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
+  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
+  * [Themer/Front end](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end)(10-20 hr/mo)
+  * [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (10-20 hr/mo)
+  * [Mentor](https://github.com/OpenProducer/community/wiki/Contributor-Roles#mentor)(10-20 hr/mo)
 * Projects
   * Newspack/Radio platform beta and service offering - https://github.com/OpenProducer/community/discussions/26
      * Angel City Jazz - https://www.openproducer.org/projects/angel-city-jazz/
