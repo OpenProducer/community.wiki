@@ -154,27 +154,26 @@ In addition to having participants pay to participate, we can also increase cont
 #### Platform
 Each participant would require a variety of contributors depending on their specific needs.
 
-- Product Manager
-- Content Creator
-- Social Media Manager
-- Designer
-- Quality Assurance Tester
-- Documentation
-- Fundraising
-- Development (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
+- [Product Manager](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management)
+- [Writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer)
+- [Marketer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#marketer)
+- [Designer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end)
+- Site Configuration
+- [Quality Assurance Tester](https://github.com/OpenProducer/community/wiki/Contributor-Roles#technical-leadarchitect)
+- [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser)
+- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
 
 #### Projects
 Each participant would require a variety of contributors depending on their specific needs.
 
-- Project Manager
-- Content Creator
-- Social Media Manager
-- Designer
+- [Project Manager](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management)
+- [Writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer)
+- [Marketer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#marketer)
+- [Designer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end)
 - Site Configuration
-- Quality Assurance Tester
-- Documentation
-- Fundraising
-- Development (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
+- [Quality Assurance Tester](https://github.com/OpenProducer/community/wiki/Contributor-Roles#technical-leadarchitect)
+- [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser)
+- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
 
 ### Participants
 We'll update the list when the program is announced and participants sign up.
