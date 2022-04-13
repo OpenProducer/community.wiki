@@ -95,7 +95,7 @@ The following is inspired by Open Collective, who just [relaunched their bounty 
 * Added to the "Confirmed Contributors" group on the OpenProducer GitHub organization
 * Become candidates to work on complex issues or projects on a negotiable per-project or hourly rate  
 
-## Crowdfunding campaign
+## Crowdfunding Campaign
 The following is 'very' inspired by CiviCRM's [Make It Happen](https://lab.civicrm.org/community/sustainability/-/wikis/Make-It-Happen) program. We will personalize this soon.... 
  
 Crowdfunding campaigns are a great way to get or support new features that you’d like to see into OpenProducer projects which haven't been included within core development. Driven by the community, crowdfunding campaigns can be a fast, easy way to support a specific new feature or improvement. Not only do they fund a specific project, a portion of each campaign directly supports the Core Team.
@@ -114,8 +114,7 @@ Crowdfunding campaigns are either carried out by the Core Team or by trusted dev
 #### What license is the code released under?
 Make it happens are all released under an open source license. We recommend AGPLv3 and require at least 'GPLv2 or later'.
 
-## Platform beta 
-
+## Platform Beta 
 We're currently working out pricing, perks, and a process for a Newspack beta/initial product offering in [this discussion](https://github.com/OpenProducer/community/discussions/26). We'll update the following section as the plan evolves.
 
 ### Purpose
@@ -138,4 +137,42 @@ During this time we would:
 - Launch the first version of the SaaS “self-service plan”, ending the beta period, and moving to general availability
  - Contribute code, documentation, and related materials back to the project during the entire process.
 
+### Pricing
+- TBD the outcome of https://github.com/OpenProducer/community/discussions/26
+
+### Hackathon
+
+In addition to having participants pay to participate, we can also increase contributions by building sites and integrations during a hackathon.
+
+#### Format
+- Organize a country-wide event. Since these events are going to be virtual, it makes sense to bring in talents from the whole country, as well as reach more organizations that would otherwise be possible.
+- Spread the work out over a few days/weeks. In order to give people the time to work on the websites for the stations, allow them to work over a longer time period than just one day. 
+- Provide virtual communication channels. Use your local WordPress community Slack group (or create one if you don’t have one already) and set up separate channels for each team to communicate. 
+
+### Parcipant Roles
+
+#### Platform
+Each participant would require a variety of contributors depending on their specific needs.
+
+- Product Manager
+- Content Creator
+- Social Media Manager
+- Designer
+- Quality Assurance Tester
+- Documentation
+- Fundraising
+- Development (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
+
+#### Projects
+Each participant would require a variety of contributors depending on their specific needs.
+
+- Project Manager
+- Content Creator
+- Social Media Manager
+- Designer
+- Site Configuration
+- Quality Assurance Tester
+- Documentation
+- Fundraising
+- Development (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
 
