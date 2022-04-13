@@ -1,7 +1,8 @@
+## Open source services
 [OpenProducer](https://opencollective.com/openproducer) is a service provider that leverages the [Open Collective](https://opencollective.com/) platform and community. A few examples of how OpenProducer can provide [services](https://github.com/OpenProducer/community/wiki/Services) are as follows:
 
-## Open source services
-Providing [services](https://github.com/OpenProducer/community/wiki/Services) to other collectives
+### Open Source projects
+Providing [services](https://github.com/OpenProducer/community/wiki/Services) to open source projects.
 
 Funds can flow as follows:
 - OpenProducer helps direct people resources (fundraising, marketing, events, social networking) to the project
@@ -112,4 +113,29 @@ Crowdfunding campaigns are either carried out by the Core Team or by trusted dev
 
 #### What license is the code released under?
 Make it happens are all released under an open source license. We recommend AGPLv3 and require at least 'GPLv2 or later'.
+
+## Platform beta 
+
+We're currently working out pricing, perks, and a process for a Newspack beta/initial product offering in [this discussion](https://github.com/OpenProducer/community/discussions/26). We'll update the following section as the plan evolves.
+
+### Purpose
+- Learn more about customer needs
+- Release DIY version of the platform(s)
+
+### Process
+Find 10 or so stations or podcasters to join the BETA
+
+For each participant, we’ll do the following:
+- Collect down payment for the first month of the full-service plan  (provide a discounted rate for a year)
+- Perform site audit checking for best practices and security concerns; make a report.
+- Setup an on-boarding meeting – At the onboarding meeting we’ll
+  - discuss the existing site to learn about any pending tasks you need taken care of right away and walk you through the site audit report.
+  - Gather use cases from them to cover the critical features
+- Build, migrate and launch each site
+
+During this time we would:
+- Iterate until we have something solid and generally usable
+- Launch the first version of the SaaS “self-service plan”, ending the beta period, and moving to general availability
+ - Contribute code, documentation, and related materials back to the project during the entire process.
+
 
