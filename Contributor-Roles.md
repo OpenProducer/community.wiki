@@ -7,6 +7,13 @@ The following roles and responsibilities are being defined and refined by projec
  - Identifying and helping formalize new partnerships
  - Helping with marketing and social media strategy
 
+### Developer
+- Estimating tasks accurately, relying on experience, skill level, and historical data.
+- Developing the requested feature(s), and fully testing all work.
+- Pushing new work to the repository on a daily basis.
+- Verifying that all work passes continuous integration (CI) testing.
+- Following through with all pull requests to make sure they get merged before going stale.
+
 ### Fundraiser
  - Develop fundraising strategies for partner and client programs.
  - Leverage OpenCollective and other crowdfunding tools.
@@ -18,6 +25,14 @@ The following roles and responsibilities are being defined and refined by projec
  - Managing our paid advertising accounts
  - Writing content for our website
  - Supporting the monthly newsletter and social media.
+
+### Mentor
+* Demonstrates some knowledge about the topic area such as having some understanding of an issue or task by clearly explaining the issue or task.
+* Asks novices to complete a task on their own.
+* Shows novices where to start a task.
+* Answers questions and engages with novices to ensure they are not blocked or stuck.
+* Asks for and accepts help from a mentor.
+* Communicates openly and publicly.
 
 ### Product/Project management
  - Establishing roadmaps and release schedules for each product
@@ -43,9 +58,3 @@ The following roles and responsibilities are being defined and refined by projec
  -  Interpret visual designs into code. 
  - Use theme functions to create displays they need.
 
-### Developer
-- Estimating tasks accurately, relying on experience, skill level, and historical data.
-- Developing the requested feature(s), and fully testing all work.
-- Pushing new work to the repository on a daily basis.
-- Verifying that all work passes continuous integration (CI) testing.
-- Following through with all pull requests to make sure they get merged before going stale.
