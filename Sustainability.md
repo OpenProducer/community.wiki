@@ -122,10 +122,10 @@ We're currently working out pricing, perks, and a process for a Newspack beta/in
 - Release DIY version of the platform(s)
 
 ### Process
-Find 10 or so stations or podcasters to join the BETA
+Find 10 or so radio stations, internet broadcasters, podcasters, music/arts orgs interested in joining this paid BETA/initial product offering
 
 For each participant, we’ll do the following:
-- Collect down payment for the first month of the full-service plan  (provide a discounted rate for a year)
+- Collect TBD down payment
 - Perform site audit checking for best practices and security concerns; make a report.
 - Setup an on-boarding meeting – At the onboarding meeting we’ll
   - discuss the existing site to learn about any pending tasks you need taken care of right away and walk you through the site audit report.
