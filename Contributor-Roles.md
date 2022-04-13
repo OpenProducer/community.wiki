@@ -1,4 +1,4 @@
-The following roles and responsibilities are being defined and refined by projects we support. These roles will evolve as we receive input in this issue https://github.com/OpenProducer/community/issues/4
+The following roles and responsibilities are being defined and refined by [projects](https://github.com/OpenProducer/community/wiki/Projects) we support. These roles will evolve as we receive input in this [discussion](https://github.com/OpenProducer/community/discussions/25).
 
 ### Community Builder
  - Support local communities
