@@ -149,7 +149,7 @@ In addition to having participants pay to participate, we can also increase cont
 - Spread the work out over a few days/weeks. In order to give people the time to work on the websites for the stations, allow them to work over a longer time period than just one day. 
 - Provide virtual communication channels. Use your local WordPress community Slack group (or create one if you don’t have one already) and set up separate channels for each team to communicate. 
 
-### Parcipant Roles
+### Contributor Roles
 
 #### Platform
 Each participant would require a variety of contributors depending on their specific needs.
@@ -176,3 +176,9 @@ Each participant would require a variety of contributors depending on their spec
 - Fundraising
 - Development (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
 
+### Participants
+We'll update the list when the program is announced and participants sign up.
+- [Angel City Jazz](https://angelcityjazz.com/) (Los Angeles, CA)
+- [Just Jazz](https://justjazz.tv/) (Los Angeles, CA)
+- [Sounds and Colors Radio](https://soundsandcolorsradio.com/) (Los Angeles, CA)
+- 
