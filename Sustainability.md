@@ -152,19 +152,18 @@ In addition to having participants pay to participate, we can also increase cont
 ### Contributor Roles
 
 #### Platform
-Each participant would require a variety of contributors depending on their specific needs.
+Collaboration will happen in the [Newspack platform repo](https://github.com/OpenProducer/newspack-platform) OpenProducer maintains. Our product manager will be responsible for assessing the resources (budget and people) needed to create and maintain the '[Radio](https://github.com/OpenProducer/newspack-platform/tree/radio)' and other subsequent branches. 
 
-- [Product Manager](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management)
+- [Product/Project Manager](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management)
 - [Writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer)
 - [Marketer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#marketer)
 - [Designer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end)
-- Site Configuration
 - [Quality Assurance Tester](https://github.com/OpenProducer/community/wiki/Contributor-Roles#technical-leadarchitect)
 - [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser)
-- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
+- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) - this work would primarily involve working with Newspack/WordPress and other projects (LibreTime, AzuraCast, Radio Station, Open Collective etc.) we're including in our platform.   
 
 #### Projects
-Each participant would require a variety of contributors depending on their specific needs.
+Projects could be done in collaboration with OpenProducer and partners like [SPEC](https://docs.specollective.org/introduction/) and [Open Collective Foundation](https://opencollective.foundation/). Each participant would be assigned a project manager and a variety of contributors depending on their specific needs.
 
 - [Project Manager](https://github.com/OpenProducer/community/wiki/Contributor-Roles#productproject-management)
 - [Writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer)
@@ -173,7 +172,7 @@ Each participant would require a variety of contributors depending on their spec
 - Site Configuration
 - [Quality Assurance Tester](https://github.com/OpenProducer/community/wiki/Contributor-Roles#technical-leadarchitect)
 - [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser)
-- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (this work would primarily be as part of the OSS projects themselves - Newspack, LibreTime, Radio Station plugin, etc.)
+- [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) - depending on the need, this work would involve working with Newspack/WordPress and other projects (LibreTime, AzuraCast, Radio Station, Open Collective etc.) we're including in our platform OR on behalf of a partner (for custom/bespoke work that would 'not' be contributed back to the open source projects).
 
 ### Participants
 We'll update the list when the program is announced and participants sign up.
