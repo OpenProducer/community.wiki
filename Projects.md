@@ -67,8 +67,8 @@
 * Project type - Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations. 
 * Website - https://newspack.blog/
 * Primary/contributor repository - https://github.com/Automattic/newspack-plugin / https://github.com/OpenProducer/newspack-platform
-* Open Collective - N/A
-* Core team (Newspack Radio platform)
+* Open Collective - https://opencollective.com/openproducer/projects/newspack
+* Core team (Newspack Radio branch)
   * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
   * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
   * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach
@@ -86,3 +86,22 @@
      * Angel City Jazz - https://www.openproducer.org/projects/angel-city-jazz/
      * Just Jazz - https://www.openproducer.org/projects/just-jazz/
   * Newspack/Radio hackathon and training series - https://github.com/OpenProducer/community/discussions/27#discussioncomment-2504332
+
+### Open Social
+* Project type - Open Social’s purpose-built online community software allows organizations to create online spaces where members can communicate, collaborate, connect and share expertise and experiences from anywhere in the world.
+* Website - https://www.getopensocial.com/
+* Primary/contributor repository - https://www.drupal.org/project/social / 
+* Open Collective - https://opencollective.com/openproducer/projects/open-social
+* Core team (OpenProducer maintained repo)
+  * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach
+#### Goals/needs/projects
+* Budget goal - 
+* People needs 
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
+  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
+  * [Themer/Front end](https://github.com/OpenProducer/community/wiki/Contributor-Roles#themerfront-end)(10-20 hr/mo)
+  * [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (10-20 hr/mo)
+  * [Mentor](https://github.com/OpenProducer/community/wiki/Contributor-Roles#mentor)(10-20 hr/mo)
+* Projects
+  * 
