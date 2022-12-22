@@ -2,9 +2,9 @@
 
 ### AzuraCast
 * Project type - self-hosted, all-in-one web radio management suite
-* Website - https://www.azuracast.com/
+* Website/OpenProducer page - https://www.azuracast.com/ / https://www.openproducer.org/projects/azuracast/
 * Primary/contributor repository - https://github.com/AzuraCast / https://github.com/OpenProducer/AzuraCast
-* Open Collective - https://opencollective.com/azuracast
+* Open Collective/OpenProducer project - https://opencollective.com/azuracast
 * Budget goal - 
 * Core team
    * [Buster "Silver Eagle" Neece (SlvrEagle23)](https://github.com/SlvrEagle23) - creator and maintainer
@@ -27,9 +27,9 @@
 
 ### LibreTime
 * Project type - open broadcast software for scheduling and remote station management
-* Website - http://libretime.org/
+* Website/OpenProducer page - http://libretime.org/ / https://www.openproducer.org/projects/libretime/
 * Primary/contributor repository - https://github.com/LibreTime/libretime / https://github.com/OpenProducer/libretime
-* OpenCollective - https://opencollective.com/libretime
+* Open Collective/OpenProducer project - https://opencollective.com/libretime
 * Core team
   * [Robb Ebright (robbt)](https://github.com/Robbt) - core development / community
   * [Lucas Bickel (hairmare)](https://github.com/hairmare) - core development / community
@@ -45,9 +45,9 @@
 
 ### Radio Station Plugin
 * Project type - WordPress plugin to run a radio station’s website
-* Website - https://netmix.com/radio-station/
+* Website/OpenProducer page - https://netmix.com/radio-station/ / https://www.openproducer.org/projects/radio-station-plugin/
 * Primary/contributor repository - https://github.com/netmix/radio-station / https://github.com/OpenProducer/radio-station/
-* Open Collective - https://opencollective.com/radio-station 
+* Open Collective/OpenProducer project - https://opencollective.com/radio-station 
 * Core team
   * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
   * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
@@ -65,9 +65,9 @@
 
 ### Newspack
 * Project type - Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations. 
-* Website - https://newspack.blog/
+* Website/OpenProducer page - https://newspack.blog/ / https://www.openproducer.org/projects/newspack/
 * Primary/contributor repository - https://github.com/Automattic/newspack-plugin / https://github.com/OpenProducer/newspack-platform
-* Open Collective - https://opencollective.com/openproducer/projects/newspack
+* Open Collective/OpenProducer project - https://opencollective.com/openproducer/projects/newspack / https://opencollective.com/openproducer/projects/newspack
 * Core team (Newspack Radio branch)
   * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
   * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
