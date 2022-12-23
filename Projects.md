@@ -43,26 +43,6 @@
   * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
 * Projects
 
-### Radio Station Plugin
-* Project type - WordPress plugin to run a radio station’s website
-* Website/OpenProducer page - https://netmix.com/radio-station/ / https://www.openproducer.org/projects/radio-station-plugin/
-* Primary/contributor repository - https://github.com/netmix/radio-station / https://github.com/OpenProducer/radio-station/
-* Open Collective/OpenProducer project - https://opencollective.com/radio-station 
-* Core team
-  * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
-  * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
-  * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach
-#### Goals/needs/projects
-* Budget goal - 
-* People needs 
-  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
-  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
-  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
-  * [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (10-20 hr/mo)
-* Projects
-  * AzuraCast / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
-  * LibreTime / Radio Station plugin integration - https://github.com/netmix/radio-station-pro/issues/30
-
 ### Newspack
 * Project type - Newspack is an open-source publishing platform built on WordPress for small to medium sized news organizations. 
 * Website/OpenProducer page - https://newspack.blog/ / https://www.openproducer.org/projects/newspack/
@@ -105,3 +85,23 @@
   * [Mentor](https://github.com/OpenProducer/community/wiki/Contributor-Roles#mentor)(10-20 hr/mo)
 * Projects
   * 
+
+### Radio Station Plugin
+* Project type - WordPress plugin to run a radio station’s website
+* Website/OpenProducer page - https://netmix.com/radio-station/ / https://www.openproducer.org/projects/radio-station-plugin/
+* Primary/contributor repository - https://github.com/netmix/radio-station / https://github.com/OpenProducer/radio-station/
+* Open Collective/OpenProducer project - https://opencollective.com/radio-station 
+* Core team
+  * [Tony Zeoli (tonyzeoli)](https://github.com/tonyzeoli) - Product owner/manager
+  * [Tony Hayes (majick777)](https://github.com/majick777) - Lead developer
+  * [Gus Austin (gusaus)](https://github.com/gusaus) - Biz dev, marketing, outreach
+#### Goals/needs/projects
+* Budget goal - 
+* People needs 
+  * [Community management/support](https://github.com/OpenProducer/community/wiki/Contributor-Roles#community-builder) (10-20 hr/mo)
+  * [Fundraiser](https://github.com/OpenProducer/community/wiki/Contributor-Roles#fundraiser) (10-20 hr/mo)
+  * [Technical writer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#writer) (10-20 hr/mo)
+  * [Developer](https://github.com/OpenProducer/community/wiki/Contributor-Roles#developer) (10-20 hr/mo)
+* Projects
+  * AzuraCast / Radio Station plugin integration - https://github.com/OpenProducer/newspack-platform/issues/8
+  * LibreTime / Radio Station plugin integration - https://github.com/OpenProducer/newspack-platform/issues/9
